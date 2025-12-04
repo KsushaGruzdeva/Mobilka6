@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#201E"
+    tools:context=".fragments.OnBoardFragment">
+
+    <TextView
+        android:id="@+id/Logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="cursive"
+        android:layout_gravity="center"
+        android:layout_marginTop="170px"
+        android:textSize="250px"
+        android:textStyle="bold"
+        android:text="Disney" />
+
+    <TextView
+        android:id="@+id/startText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:layout_marginHorizontal="50px"
+        android:textSize="50px"
+        android:text="Welcome to Disney Characters! Discover the magical world of Disney through our app! Immerse yourself in the fairy tale atmosphere of Disney and learn more about your favorite characters! 🏰✨" />
+
+    <Button
+        android:id="@+id/singIn"
+        android:layout_width="320px"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:text="SingIn" />
+
+    <Button
+        android:id="@+id/singUp"
+        android:layout_width="320px"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:text="SingUp" />
+</LinearLayout>

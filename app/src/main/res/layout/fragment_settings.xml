@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".fragments.SettingsFragment"
+    android:background="#201E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/settingsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="100px"
+            android:fontFamily="cursive"
+            android:text="Settings"
+            android:textSize="80px"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Email"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnSaveEmail"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Сохранить Email"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/etOldPassword"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Старый пароль"
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etNewPassword"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Новый пароль"
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnChangePassword"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Изменить пароль"
+
+            android:layout_marginBottom="24dp"/>
+
+        <Switch
+            android:id="@+id/switchNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Уведомления"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+
+        <Switch
+            android:id="@+id/switchDarkTheme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Тёмная тема"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/etBackupFilename"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Имя файла резервной копии"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnCreateBackup"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Создать резервную копию"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnDeleteBackup"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Удалить резервную копию"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnRestoreBackup"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Восстановить резервную копию"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/txtBackupInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Резервная копия отсутствует"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp"
+            android:gravity="start"/>
+
+    </LinearLayout>
+
+</ScrollView>

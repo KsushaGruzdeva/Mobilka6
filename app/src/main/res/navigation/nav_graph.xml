@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/onBoardFragment">
+
+    <!-- OnBoard Fragment -->
+    <fragment
+        android:id="@+id/onBoardFragment"
+        android:name="com.example.firstapp.fragments.OnBoardFragment"
+        android:label="OnBoardFragment">
+        <action
+            android:id="@+id/action_onBoard_to_signIn"
+            app:destination="@id/signInFragment" />
+
+        <action
+            android:id="@+id/action_onBoard_to_signUp"
+            app:destination="@id/signUpFragment" />
+    </fragment>
+
+    <!-- SignIn Fragment -->
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.example.firstapp.fragments.SignInFragment"
+        android:label="SignInFragment">
+        <argument
+            android:name="user"
+            app:argType="com.example.firstapp.User"
+            app:nullable="true"
+            android:defaultValue="@null" />
+
+        <action
+            android:id="@+id/action_signIn_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/onBoardFragment"
+            app:popUpToInclusive="true">
+            <argument
+                android:name="user"
+                app:argType="com.example.firstapp.User" />
+        </action>
+
+        <action
+            android:id="@+id/action_signIn_to_signUp"
+            app:destination="@id/signUpFragment">
+        </action>
+    </fragment>
+
+    <!-- SignUp Fragment -->
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.firstapp.fragments.SignUpFragment"
+        android:label="SignUpFragment">
+        <argument
+            android:name="user"
+            app:argType="com.example.firstapp.User"
+            app:nullable="true"
+            android:defaultValue="@null" />
+
+        <action
+            android:id="@+id/action_signUp_back_to_signIn"
+            app:destination="@id/signInFragment"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="false">
+            <argument
+                android:name="user"
+                app:argType="com.example.firstapp.User"
+                app:nullable="true"
+                android:defaultValue="@null" />
+        </action>
+    </fragment>
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.firstapp.fragments.HomeFragment"
+        android:label="HomeFragment">
+        <argument
+            android:name="user"
+            app:argType="com.example.firstapp.User" />
+
+        <action
+            android:id="@+id/action_home_back_to_onBoard"
+            app:destination="@id/onBoardFragment"
+            app:popUpTo="@id/onBoardFragment"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_homeFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <!-- Settings Fragment -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.firstapp.fragments.SettingsFragment"
+        android:label="SettingsFragment">
+        <action
+            android:id="@+id/action_settings_to_home"
+            app:destination="@id/homeFragment" />
+    </fragment>
+</navigation>

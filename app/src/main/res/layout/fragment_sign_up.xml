@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sing_up"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#201E"
+    tools:context=".fragments.SignUpFragment">
+
+    <TextView
+        android:id="@+id/singUpText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="cursive"
+        android:layout_gravity="center"
+        android:layout_marginTop="170px"
+        android:textSize="250px"
+        android:textStyle="bold"
+        android:text="SingUp" />
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:minHeight="48dp"
+        android:hint="Type username" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:minHeight="48dp"
+        android:hint="Type email" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:minHeight="48dp"
+        android:hint="Type password" />
+
+    <EditText
+        android:id="@+id/confirm_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:minHeight="48dp"
+        android:hint="Type password again" />
+
+    <Button
+        android:id="@+id/singUpBtm"
+        android:layout_width="320px"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50px"
+        android:text="SingUp" />
+</LinearLayout>
